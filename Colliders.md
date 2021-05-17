@@ -30,6 +30,7 @@ Lo siguiente se realiza dentro del script ColliderController:
 4. Calculamos la distancia entre este punto y el centro del circulo, si la distancia es menor o igual al radio del circulo entonces tenemos una colisión.
 
 Imagen del código:
+
 ![image](https://user-images.githubusercontent.com/81935360/118422290-c789ea80-b677-11eb-8c02-753b7ae7d8a3.png)
 
 * Para la detección entre círculos:
@@ -39,11 +40,18 @@ Imagen del código:
 2. Si la distancia es mayor o igual que la suma de los radios de los círculos entonces tenemos una colisión. 
 
 Imagen del código:
+
 ![image](https://user-images.githubusercontent.com/81935360/118422342-dec8d800-b677-11eb-98b6-bcd7d4c97486.png)
 
 ## Uso de la colisión:
 
-En el momento en el que ocurre una colisión se busca en todos los scripts, de cada objeto involucrado en ella, una funcion llamada OnCollision (que recibe como argumento el objeto con el que se colisiono) y se ejecuta.
+En el momento en el que ocurre una colisión se busca en todos los scripts, de cada objeto involucrado en ella, una función llamada OnCollision (que recibe como argumento el objeto con el que se colisiono) y se ejecuta.
+
+![image](https://user-images.githubusercontent.com/81935360/118423260-7a0e7d00-b679-11eb-862c-72bfc1059fba.png)
+
+Ejemplo del uso de la función: 
+
+![image](https://user-images.githubusercontent.com/81935360/118423297-8e527a00-b679-11eb-8b5f-778709430900.png)
 
 ## Excepciones en colisiones:
 
