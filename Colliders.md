@@ -4,7 +4,11 @@ Para el funcionamiento general de este sistema son necesarios los siguientes scr
 
 * BoxColliderSim - Este script se colocara dentro de los objetos que requieran un collider de forma cuadrada, contiene un arreglo con un par de valores flotantes,  el primero representa la altura y el segundo la anchura, ademas contiene una función que dibujara un rectángulo verde según estos valores.
 
+![image](https://user-images.githubusercontent.com/81935360/118422589-5dbe1080-b678-11eb-89f5-0a3ba38f9f12.png)
+
 * CircleColliderSim - Este script se colocara dentro de los objetos que requieran un collider de forma circular, contiene solo un valor flotante, este representa el radio del circulo, ademas contiene una función que dibujara un circulo verde según este valor. 
+
+![image](https://user-images.githubusercontent.com/81935360/118422567-50088b00-b678-11eb-85f2-8cb4d9b1c8cc.png)
 
 * ColliderController - Este sera el encargado de verificar si existen colisiones entre los objetos, contiene dos pares de listas, el primer par consiste en una lista que contiene todos los BoxColliderSim en escena y otra con todos los CircleColliderSim. El otro par de listas contienen valores de strings que representan los "tags" que deberán ser ignorados en las colisiones, esto se explicara más adelante.
 
@@ -48,6 +52,7 @@ Existen casos en los cuales no queremos que una colisión se registre, por ejemp
 4. Si concuerdan los tags entonces el booleano generado anteriormente pasa a verdadero y se utiliza para saltarnos la iteración en el set de fors externo. 
 
 Imagen del código:
+
 ![image](https://user-images.githubusercontent.com/81935360/118422158-872a6c80-b677-11eb-9904-47e327dee530.png)   
 
 
