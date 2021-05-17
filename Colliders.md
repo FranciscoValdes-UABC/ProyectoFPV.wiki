@@ -31,7 +31,13 @@ Lo siguiente se realiza dentro del script ColliderController:
 
 ## Excepciones en colisiones:
 
-Existen casos en los cuales no queremos que una colisión se registre, por ejemplo como los proyectiles aparecen dentro del jugador al momento de disparar, si no evitamos que esta colisión ocurra los proyectiles harán daño al mismo jugador que lo lanzo, para evitar que esto suceda se hizo lo siguiente. 
+Existen casos en los cuales no queremos que una colisión se registre, por ejemplo como los proyectiles aparecen dentro del jugador al momento de disparar, si no evitamos que esta colisión ocurra los proyectiles harán daño al mismo jugador que lo lanzo, para evitar que esto suceda se hizo lo siguiente:
+
+1. Dentro de las los fors que iteran entre los scripts de colliders creamos un booleano que inicie en falso.
+
+2. Se agrega otro set de fors que iteren sobre las dos listas de strings que representan los tags, dentro de este for se accede a los objetos actuales que contienen a los scripts de colliders en el par de fors exterior, se verifica que sus tags no concuerden con las de las listas de objetos a ignorar (el tag en el indice n de la lista uno no puede colisionar con el tag en el indice n de la lista 2).
+
+4. Si concuerdan los tags entonces el booleano generado anteriormente pasa a verdadero y se utiliza para saltarnos la iteración en el set de fors externo. 
    
 
 ## Referencias: 
