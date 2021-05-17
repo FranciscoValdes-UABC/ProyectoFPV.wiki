@@ -8,6 +8,8 @@ Para el funcionamiento general de este sistema son necesarios los siguientes scr
 
 * ColliderController - Este sera el encargado de verificar si existen colisiones entre los objetos, contiene dos pares de listas, el primer par consiste en una lista que contiene todos los BoxColliderSim en escena y otra con todos los CircleColliderSim. El otro par de listas contienen valores de strings que representan los "tags" que deberán ser ignorados en las colisiones, esto se explicara más adelante.
 
+![image](https://user-images.githubusercontent.com/81935360/118422092-6235f980-b677-11eb-9bf8-0ebdab66593d.png)
+![image](https://user-images.githubusercontent.com/81935360/118422099-67934400-b677-11eb-9aec-084ec4743868.png)
 
 ## Detección de colisiones:
 
@@ -23,11 +25,17 @@ Lo siguiente se realiza dentro del script ColliderController:
 
 4. Calculamos la distancia entre este punto y el centro del circulo, si la distancia es menor o igual al radio del circulo entonces tenemos una colisión.
 
+Imagen del código:
+![image](https://user-images.githubusercontent.com/81935360/118422290-c789ea80-b677-11eb-8c02-753b7ae7d8a3.png)
+
 * Para la detección entre círculos:
 
 1. Obtenemos la distancia entre los centros de los círculos.
 
 2. Si la distancia es mayor o igual que la suma de los radios de los círculos entonces tenemos una colisión. 
+
+Imagen del código:
+![image](https://user-images.githubusercontent.com/81935360/118422342-dec8d800-b677-11eb-98b6-bcd7d4c97486.png)
 
 ## Excepciones en colisiones:
 
@@ -38,7 +46,10 @@ Existen casos en los cuales no queremos que una colisión se registre, por ejemp
 2. Se agrega otro set de fors que iteren sobre las dos listas de strings que representan los tags, dentro de este for se accede a los objetos actuales que contienen a los scripts de colliders en el par de fors exterior, se verifica que sus tags no concuerden con las de las listas de objetos a ignorar (el tag en el indice n de la lista uno no puede colisionar con el tag en el indice n de la lista 2).
 
 4. Si concuerdan los tags entonces el booleano generado anteriormente pasa a verdadero y se utiliza para saltarnos la iteración en el set de fors externo. 
-   
+
+Imagen del código:
+![image](https://user-images.githubusercontent.com/81935360/118422158-872a6c80-b677-11eb-9904-47e327dee530.png)   
+
 
 ## Referencias: 
 https://yal.cc/rectangle-circle-intersection-test/
