@@ -3,14 +3,32 @@
 Para el funcionamiento general de este sistema son necesarios los siguientes scripts:
 
 * BoxColliderSim - Este script se colocara dentro de los objetos que requieran un collider de forma cuadrada, contiene un arreglo con un par de valores flotantes,  el primero representa la altura y el segundo la anchura, ademas contiene una función que dibujara un rectángulo verde según estos valores.
-* CircleColliderSim - Este script se colocara dentro de los objetos que requieran un collider de forma circular, contiene solo un valor flotante, este representa el radio del circulo, ademas contiene una función que dibujara un circulo verde segun este valor. 
+
+* CircleColliderSim - Este script se colocara dentro de los objetos que requieran un collider de forma circular, contiene solo un valor flotante, este representa el radio del circulo, ademas contiene una función que dibujara un circulo verde según este valor. 
+
 * ColliderController - Este sera el encargado de verificar si existen colisiones entre los objetos, contiene dos pares de listas, el primer par consiste en una lista que contiene todos los BoxColliderSim en escena y otra con todos los CircleColliderSim. El otro par de listas contienen valores de strings que representan los "tags" que deberán ser ignorados en las colisiones, esto se explicara más adelante.
 
 
 ## Detección de colisiones:
 
-Lo siguiente se realiza dentro del script ColliderController.
+Lo siguiente se realiza dentro del script ColliderController:
  
-* Se itera sobre ambas listas para encontrar todos los pares de círculos y rectángulos que se encuentren en escena, sobre estos se verificaron intersecciones utilizando los métodos definidos en este blog:
+* Para la detección de colisiones entre círculos y cuadrados:
+
+1. Se itera las listas de CircleColliderSim y BoxColliderSim, esto nos da todos los pares de círculos y rectángulos existentes en escena.
+
+2. Se obtiene la posición de CircleColliderSim en relación con BoxColliderSim, esto generaliza el problema y evita conflictos en el momento en el que el cuadrado rota (lo cual ocurre constantemente debido a la naturaleza del juego).
+
+3. Se encuentra el punto mas cercano al circulo en el perímetro del cuadrado.
+
+4. Calculamos la distancia entre este punto y el centro del circulo, si la distancia es menor o igual al radio del circulo entonces tenemos una colisión.
+
+* Para la detección entre círculos:
+
+1. Obtenemos la distancia entre los centros de los círculos.
+
+2. Si la distancia es mayor o igual que la suma de los radios de los círculos entonces tenemos una colisión. 
+
+
+## Referencias: 
 https://yal.cc/rectangle-circle-intersection-test/
-Sin embargo el blog habla de rectángulos que estén alineados con el los ejes globales, mientras que nuestros rectángulos podrían rotar, para solucionar este problema se tomaron las posiciones de forma relativa al rectángulo mismo, esto anula cualquier rotación que pueda tener dentro de las formulas, haciendo que estas vuelvan a ser validas.
