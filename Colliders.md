@@ -41,6 +41,10 @@ Imagen del código:
 Imagen del código:
 ![image](https://user-images.githubusercontent.com/81935360/118422342-dec8d800-b677-11eb-98b6-bcd7d4c97486.png)
 
+## Uso de la colisión:
+
+En el momento en el que ocurre una colisión se busca en todos los scripts, de cada objeto involucrado en ella, una funcion llamada OnCollision (que recibe como argumento el objeto con el que se colisiono) y se ejecuta.
+
 ## Excepciones en colisiones:
 
 Existen casos en los cuales no queremos que una colisión se registre, por ejemplo como los proyectiles aparecen dentro del jugador al momento de disparar, si no evitamos que esta colisión ocurra los proyectiles harán daño al mismo jugador que lo lanzo, para evitar que esto suceda se hizo lo siguiente:
