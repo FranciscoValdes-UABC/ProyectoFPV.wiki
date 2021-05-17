@@ -29,6 +29,10 @@ Lo siguiente se realiza dentro del script ColliderController:
 
 2. Si la distancia es mayor o igual que la suma de los radios de los círculos entonces tenemos una colisión. 
 
+## Excepciones en colisiones:
+
+Existen casos en los cuales no queremos que una colisión se registre, por ejemplo como los proyectiles aparecen dentro del jugador al momento de disparar, si no evitamos que esta colisión ocurra los proyectiles harán daño al mismo jugador que lo lanzo, para evitar que esto suceda se hizo lo siguiente. 
+   
 
 ## Referencias: 
 https://yal.cc/rectangle-circle-intersection-test/
