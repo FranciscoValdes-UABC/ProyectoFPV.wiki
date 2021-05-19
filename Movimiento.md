@@ -90,7 +90,8 @@ public class Disparo : MonoBehaviour
             flechaDireccion.transform.RotateAround(transform.position, flechaDireccion.transform.forward, Input.GetAxisRaw("Vertical") * SpeedOfChangeAngle * Time.deltaTime);
         }
     }
-} `
+}
+`
 
 ## Movimiento Espacial
 
