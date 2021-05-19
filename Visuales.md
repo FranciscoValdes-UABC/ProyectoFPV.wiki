@@ -8,7 +8,9 @@ Para implementar las animaciones primero se agregaron "Animation controllers" a 
    * Disparo: Esta deberá ocurrir solo en el momento en que el jugador dispare.
    
    Para pasar entre animaciones el controlador deben de haber variables dentro del mismo, las variables definidas son las siguientes:
-   * d 
+   * Moving: Es una variable de tipo booleana.
+   * Shoot: Es una variable de tipo Trigger.
+ 
  * Flecha:
 
  * Explosión:
