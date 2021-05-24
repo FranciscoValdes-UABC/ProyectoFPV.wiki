@@ -24,8 +24,21 @@ Y se inicializa la flechaDireccion en su posición.
 
 ![image](https://user-images.githubusercontent.com/81935334/118875799-588fda00-b8a1-11eb-8b43-c32178ff3465.png)
 
+Los primeros dos if que se encuentran dentro de la función, se utilizan para que el jugador solo pueda disparar una vez. Dentro del primer if se encuentran las opciones para generar el disparo, como primera acción se realiza la animación de disparo, se instancia el objeto de proyectil y se le agrega su colisionador.
+Posteriormente se le asignan los valores iniciales y los que se imprimirán en las etiquetas de la escena.
+
+Las condiciones siguientes de telcas modifican la velocidad, dada una variable si es que se desea incrementar más rápido la velocidad. Como se observa en la imagen, en las dos condicionales se cambia la velocidad inicial y el tamaño de la flechaDireccion, para mostrar gráficamente el cambio de velocidad.
+
+Para asignar el ángulo en el cual se disparará el proyectil se utiliza el eje "vertical" ya que se utilizarán las teclas w y s, ya que Unity las delimita como predeterminadas para este eje. De igual manera que el cambio de velocidad se tiene una variable que permite cambiar la velocidad de cambio dentro del ángulo, y se cambia la rotación de la flecha, sin embargo se modifica el centro con la opción RotateAround.
+
+* Comienzo de movimiento
+
+![image](https://user-images.githubusercontent.com/81935334/119416132-dab83e00-bca7-11eb-81f7-d8423318ac1e.png)
+
+Para
+
 ## Movimiento Espacial
 
-a
+
 
 ## Movimiento Gravitacional
