@@ -33,9 +33,9 @@ Para asignar el ángulo en el cual se disparará el proyectil se utiliza el eje 
 
 * Comienzo de movimiento
 
-![image](https://user-images.githubusercontent.com/81935334/119416132-dab83e00-bca7-11eb-81f7-d8423318ac1e.png)
+![image](https://user-images.githubusercontent.com/81935334/119416572-ca549300-bca8-11eb-8800-3cd2d282cb5b.png)
 
-Para
+Para comenzar el movimiento de proyectil, se asigna un gameManager, un vector P de posición y uno de velocidad
 
 ## Movimiento Espacial
 
