@@ -33,9 +33,23 @@ Para asignar el ángulo en el cual se disparará el proyectil se utiliza el eje 
 
 * Comienzo de movimiento
 
-![image](https://user-images.githubusercontent.com/81935334/119416572-ca549300-bca8-11eb-8800-3cd2d282cb5b.png)
+![image](https://user-images.githubusercontent.com/81935334/119416783-43ec8100-bca9-11eb-9101-eb6fb548ac87.png)
 
-Para comenzar el movimiento de proyectil, se asigna un gameManager, un vector P de posición y uno de velocidad
+Para comenzar el movimiento de proyectil, se asigna un gameManager (se encarga de el sistema de turnos), un vector P de posición, uno de velocidad y un peso predeterminado en 1.
+Posteriormente se buscan todos los camposGravitatorios que se encuentran en la escena.
+Y se imprimen los valores de dichos vectores.
+
+* Funcion Update
+
+![image](https://user-images.githubusercontent.com/81935334/119418457-e22e1600-bcac-11eb-927b-1f5433c1de48.png)
+
+El fragmento de código que se muestra en la imagen, verifica si el tiempo transcurrido desde el disparo es mayor al tiempo máximo de turno. Si esta condición es verdadera, se cambia de turno, realiza la animación de explosión y lo destruye.
+
+![image](https://user-images.githubusercontent.com/81935334/119420496-7b5f2b80-bcb1-11eb-84c5-7c9d2678717e.png)
+
+s
+
+A continuación se mostrarán los diferentes comportamientos dependiendo si se encuentra dentro de un planeta o fuera.
 
 ## Movimiento Espacial
 
