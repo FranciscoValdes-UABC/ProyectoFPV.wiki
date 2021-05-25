@@ -58,4 +58,10 @@ A continuación se mostrarán los diferentes comportamientos dependiendo si se e
 
 ![image](https://user-images.githubusercontent.com/81935334/119426079-71dbc080-bcbd-11eb-9f92-d748d2b9818d.png)
 
+En la imagen anterior se muestra una condición, la cual verifica con el valor bandera obtenido anteriormente, si es que se encuentra dentro de un planeta. Si el resultado es falso, las siguientes líneas muestran que debido a que se encuentra en el espacio el movimiento es lineal, y sin una aceleración, por lo tanto solo se utiliza la velocidad asignada actualizando su posición multiplicando por el tiempo entre frame y frame.
+
 ## Movimiento Gravitacional
+
+![image](https://user-images.githubusercontent.com/81935334/119426332-dd259280-bcbd-11eb-94f0-f960ee2ed56a.png)
+
+
