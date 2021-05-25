@@ -64,4 +64,7 @@ En la imagen anterior se muestra una condición, la cual verifica con el valor b
 
 ![image](https://user-images.githubusercontent.com/81935334/119426332-dd259280-bcbd-11eb-94f0-f960ee2ed56a.png)
 
-
+En la primera línea lo primero a realizar es el calculo de un vector apuntando desde la posición del proyectil hacia el centro del planeta.
+Posteriormente se utiliza la formula F = Gm1m2/r2 para calcular la fuerza de gravedad dentro del planeta, tomando como masa, la escala del objeto, y radio la magnitud del vector A.
+Para calcular la velocidad se toma el resultado anterior multiplicado por el vector unitario de A, para que la fuerza de gravedad apunte hacia el centro del planeta y el peso dado, todo multiplicado por el tiempo transcurrido entre frame y frame.
+Las últimas dos líneas se utilizan debido a que la posición se encuentra en terminos de x, y y z por lo tanto se trasforma la velocidad a un vector con x, y y z. Y se asigna a la posición multiplicado por el tiempo.
