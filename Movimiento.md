@@ -45,14 +45,17 @@ Y se imprimen los valores de dichos vectores.
 
 El fragmento de código que se muestra en la imagen, verifica si el tiempo transcurrido desde el disparo es mayor al tiempo máximo de turno. Si esta condición es verdadera, se cambia de turno, realiza la animación de explosión y lo destruye.
 
+* Verificación planetaria
+
 ![image](https://user-images.githubusercontent.com/81935334/119420496-7b5f2b80-bcb1-11eb-84c5-7c9d2678717e.png)
 
-s
+Dentro de los condicionales anteriores se verifica si es que se encuentra dentro de un planeta o no, tomando como variable bandera, "dentro" que inicialmente es 0, se realiza un recorrido por cada campo encontrado anteriormente, y se realiza una operación de distancia para verificar si se encuentra dentro de este mismo. 
+Si es así se cambia el valor de dentro, se asigna la variable g a la gravedad de dicho campo y se crea un vector A (aceleración) unitario con dirección al centro del campo. Si la condición resulta ser falsa significa que se encuentra dentro de un campo, y se realiza una operación de distancia para verificar si en algún momento sale de este, si llega a salir se asigna g a 0 ya que en el espacio no hay gravedad y el vector A se reinicia.
 
 A continuación se mostrarán los diferentes comportamientos dependiendo si se encuentra dentro de un planeta o fuera.
 
 ## Movimiento Espacial
 
-
+![image](https://user-images.githubusercontent.com/81935334/119426079-71dbc080-bcbd-11eb-9f92-d748d2b9818d.png)
 
 ## Movimiento Gravitacional
