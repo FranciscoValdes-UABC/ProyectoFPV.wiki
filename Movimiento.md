@@ -4,7 +4,9 @@ Para el movimiento del personaje se siguieron los siguientes pasos:
 
 * Declaración de variables:
 * En la función Awake(), que ocurre incluso antes que la función Start(), se asignan las referencias al animator, GameManager, se le da valor a pos y ocurre una iteración de la función GeneralPolarMovement(), esto logra posicionar a los personajes de forma correcta en un primer momento.
-* En la funcion Update() se manda a llamar a la funcion GeneralPolarMovement
+* En la función Update() se manda a llamar a la función GeneralPolarMovement, ademas, se verifica si el jugador esta presionando a las teclas correspondientes a movimiento, esto se usa para controlar las animaciones y la rotación del jugador, si se quiere mover a la izquierda se rota el jugador 180 grados, de no ser así se invierte esta rotación. 
+* En la función GeneralPolarMovement(), se obtiene la dirección que debería tomarse como "arriba" según la posición del jugador a lo largo del planeta, esta dirección se le asigna a transform.up para que se vea dicha rotación. Tambien se hacen los cálculos del movimiento en coordenadas polares, para esto se utiliza la variable pos, esta representa el vector de posición en coordenadas polares, por eso solo se cambia su valor de "y" para representar el movimiento a lo largo del planeta, el valor de "x" es estático y solo se le asigna el valor de la altura (relativa al planeta) del personaje, posteriormente se calculan las coordenadas cartesianas basándose en estos valores y se asignan al personaje.   
+
 
 # Proyectiles
 
