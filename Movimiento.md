@@ -1,6 +1,10 @@
 # Jugador
 
+Para el movimiento del personaje se siguieron los siguientes pasos:
 
+* Declaración de variables:
+* En la función Awake(), que ocurre incluso antes que la función Start(), se asignan las referencias al animator, GameManager, se le da valor a pos y ocurre una iteración de la función GeneralPolarMovement(), esto logra posicionar a los personajes de forma correcta en un primer momento.
+* En la funcion Update() se manda a llamar a la funcion GeneralPolarMovement
 
 # Proyectiles
 
